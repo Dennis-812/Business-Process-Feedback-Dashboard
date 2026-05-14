@@ -5,7 +5,7 @@ Dieses Projekt entstand aus meinem Interesse an digitalen Prozessen, Datenanalys
 Ziel war es, ein kleines Dashboard zur Visualisierung von Kundenfeedback und Prozesskennzahlen zu entwickeln.
 
 ## Live Demo
-https://dennis-812.github.io/MiniProjekt/
+https://dennis-812.github.io/Business-Process-Feedback-Dashboard/
 
 ## Funktionen
 
